@@ -1,0 +1,6 @@
+{
+  "name": "WxB Reaper Official Esports",
+  "description": "Official homepage for WxB Reaper, a South Asian PUBG Mobile esports organisation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
